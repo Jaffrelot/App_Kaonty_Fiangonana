@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Kaonty-fiangonana",
+    "slug": "expo-react-native",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/Logo_kaonty.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/Logo_kaonty.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/Logo_kaonty.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.jaffrelot.exporeactnative"
+    },
+    "web": {
+      "favicon": "./assets/Logo_kaonty.png"
+    },
+    "plugins": [
+      "expo-sqlite",
+      "@react-native-community/datetimepicker",
+      "expo-font",
+      "expo-asset"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "faa6e3ee-2374-43f3-b61a-c21939238cc4"
+      }
+    }
+  }
+}
